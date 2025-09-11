@@ -1,0 +1,13 @@
+﻿services:
+  simplyblog.api:
+    image: simplyblog.api
+    build:
+      context: .
+      dockerfile: SimplyBlog.API/Dockerfile
+
+  simplyblog.data:
+    image: simplyblog.data
+    build:
+      context: .
+      dockerfile: SimplyBlog.Data/Dockerfile
+

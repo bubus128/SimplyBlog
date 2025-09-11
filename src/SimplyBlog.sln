@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimplyBlog.API", "SimplyBlog.API\SimplyBlog.API.csproj", "{4CECC534-D756-4197-94F0-BFC78BBF8EFA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{47AEC2BC-2E2C-485F-ABB3-F0FD98B7F706}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimplyBlog.UnitTests", "SimplyBlog.UnitTests\SimplyBlog.UnitTests.csproj", "{6E90B1E2-9AF7-4DB3-8845-7D1C3E9B6854}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimplyBlog.Business", "SimplyBlog.Business\SimplyBlog.Business.csproj", "{CE3C59AB-A638-4BCD-9DEB-4DE232B3E818}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimplyBlog.Data", "SimplyBlog.Data\SimplyBlog.Data.csproj", "{08C74E7A-67BA-4778-9253-9B0143681876}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4CECC534-D756-4197-94F0-BFC78BBF8EFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CECC534-D756-4197-94F0-BFC78BBF8EFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CECC534-D756-4197-94F0-BFC78BBF8EFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CECC534-D756-4197-94F0-BFC78BBF8EFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E90B1E2-9AF7-4DB3-8845-7D1C3E9B6854}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E90B1E2-9AF7-4DB3-8845-7D1C3E9B6854}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E90B1E2-9AF7-4DB3-8845-7D1C3E9B6854}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E90B1E2-9AF7-4DB3-8845-7D1C3E9B6854}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE3C59AB-A638-4BCD-9DEB-4DE232B3E818}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE3C59AB-A638-4BCD-9DEB-4DE232B3E818}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE3C59AB-A638-4BCD-9DEB-4DE232B3E818}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE3C59AB-A638-4BCD-9DEB-4DE232B3E818}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08C74E7A-67BA-4778-9253-9B0143681876}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08C74E7A-67BA-4778-9253-9B0143681876}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08C74E7A-67BA-4778-9253-9B0143681876}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08C74E7A-67BA-4778-9253-9B0143681876}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

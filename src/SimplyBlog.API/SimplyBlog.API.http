@@ -1,0 +1,6 @@
+@SimplyBlog.API_HostAddress = http://localhost:5188
+
+GET {{SimplyBlog.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
